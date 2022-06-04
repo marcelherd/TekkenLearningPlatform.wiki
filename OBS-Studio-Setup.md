@@ -19,3 +19,25 @@ After installing the plugin, open OBS Studio and click on `Tools` -> `obs-websoc
 Next, open up OBS Studio and click on `File` -> `Settings`. Navigate to the `Output` tab and note down your `Recording Path`. Paste this value under `Recording path` in TekkenLearningPlatform's settings. I recommend leaving the setting `Matches per recording` on `1` **unless** you're going to upload your recordings automatically. All of your recordings will be renamed automatically to be more descriptive if this setting is left on `1`.
 
 Click `Update Settings` in the web application to apply the changes.
+
+## Recording settings
+
+All of your video recordings will use the settings you have configured in OBS Studio, as the recordings are made by controlling OBS Studio. I use the following settings for high quality recordings:
+
+`File` -> `Settings` -> `Output`
+
+- `Recording Quality`: `High Quality, Medium File Size`
+- `Recording Format`: `flv`
+- `Encoder`: `Hardware (NVENC)` (Nvidia only I think)
+
+`File` -> `Settings` -> `Video`
+
+- `Base (Canvas) Resolution`: Highest available
+- `Output (Scaled) Resolution`: Same as base resolution
+- `Common FPS Values`: `60`
+
+Please note that this will create very large files. If you want to save space, I recommend reducing FPS to 30 first.
+
+## Notation sync
+
+TODO
