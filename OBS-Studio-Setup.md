@@ -45,6 +45,7 @@ For example:
 
 ![image](https://user-images.githubusercontent.com/9662662/171997845-a40551b7-9f58-454e-b56f-d1ca3da6fcdf.png)
 
+TekkenLearningPlatform's recorder will automatically update the text value of these sources as you play.
 
 ### Video output
 
