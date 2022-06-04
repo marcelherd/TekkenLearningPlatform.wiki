@@ -22,10 +22,37 @@ Click `Update Settings` in the web application to apply the changes.
 
 ## Recording settings
 
-All of your video recordings will use the settings you have configured in OBS Studio, as the recordings are made by controlling OBS Studio. I use the following settings for high quality recordings:
+All of your video recordings will use the settings you have configured in OBS Studio, as the recordings are made by controlling OBS Studio. Therefore, you **must** set up OBS Studio before attempting to record your matches.
+
+### Scene setup
+
+At the bottom left of OBS Studio, click on the `+` button to add a new source to your scene. Select `Game Capture` -> `Create new` -> `OK`. It will automatically open the properties of the newly created game capture source. Use the following settings:
+
+- `Mode`: `Capture specific window`
+- `Window`: `[TekkenGame-Win64-Shipping.exe]: TEKKEN 7` (Tekken 7 needs to be running while setting this up)
+- `Window Match Priority`: `Match title, otherwise find window of same executable`
+
+Do not activate any of the checkboxes and hit `OK`. Left click `Game Capture` in the `Sources` list at the bottom left of OBS Studio. It should show a red rectangle in the preview pane. If the size of the red rectangle does not match the size of the preview, right click in the middle of the preview while the red rectangle is visible and choose `Transform` -> `Fit to screen`.
+
+### Notation sync (Optional)
+
+If you have enabled the `notation sync` functionality in TekkenLearningPlatform, additional scene setup in OBS Studio is required. You will have to add several `Text (GDI+)` source to your scene and adjust their position/size/color and so on. It is only important that each source is of type `Text (GDI+)` and the name of the source must match:
+
+- "p1move": which move player 1 is using (I positioned it at the bottom left of my video)
+- "p2move" which move player 2 is using (I positioned it at the bottom right of my video)
+
+For example:
+
+![image](https://user-images.githubusercontent.com/9662662/171997845-a40551b7-9f58-454e-b56f-d1ca3da6fcdf.png)
+
+
+### Video output
+
+I use the following settings for high quality recordings:
 
 `File` -> `Settings` -> `Output`
 
+- `Recording Path`: Choose a folder where your video recordings will be saved, the same path needs to be configured in TekkenLearningPlatform's web application
 - `Recording Quality`: `High Quality, Medium File Size`
 - `Recording Format`: `flv`
 - `Encoder`: `Hardware (NVENC)` (Nvidia only I think)
@@ -38,6 +65,4 @@ All of your video recordings will use the settings you have configured in OBS St
 
 Please note that this will create very large files. If you want to save space, I recommend reducing FPS to 30 first.
 
-## Notation sync
-
-TODO
+**Highly recommended:** Start Tekken 7, go to OBS Studio, click on `Start Recording`, play around in Tekken 7, then click on `Stop Recording`. Check the recording path and ensure that the video was saved there and your gameplay is visible.
