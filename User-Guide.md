@@ -1,4 +1,4 @@
-### Installation
+## Installation
 
 To install TekkenLearningPlatform, simply download `tlp_win64.zip` from the [latest release](https://github.com/marcelherd/TekkenLearningPlatform/releases).
 
@@ -24,7 +24,7 @@ To keep track of any matches played, please start up Tekken 7 first and then dou
 
 You do not have to start up the web application unless you want to view your statistics. Any matches played should show up automatically in the web application. You can use `start_all.bat` to automatically start up both the recorder and the web application.
 
-### Upgrading
+## Upgrading
 
 Simply download the [newest release](https://github.com/marcelherd/TekkenLearningPlatform/releases) and overwrite the included `database.db` with your existing `database.db` file.
 
