@@ -26,6 +26,6 @@ You do not have to start up the web application unless you want to view your sta
 
 # Upgrading
 
-Simply download the [newest release](https://github.com/marcelherd/TekkenLearningPlatform/releases) and overwrite the included `database.db` with your existing `database.db` file.
+Simply download the [newest release](https://github.com/marcelherd/TekkenLearningPlatform/releases) and overwrite the included `database.db` with your existing `database.db` file. Unless specified otherwise in the release, overwrite the included `config.yaml` with your existing `config.yaml` file to keep your settings.
 
 **Careful**: Do not overwrite your existing `database.db` file if you have already played and saved matches, or they will be lost permanently!
