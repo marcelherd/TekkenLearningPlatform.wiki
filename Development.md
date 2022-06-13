@@ -1,6 +1,6 @@
 # Development environment setup
 
-Work in progress
+Work in progress; will write this when someone asks for it
 
 ```sh
 git clone https://github.com/marcelherd/TekkenLearningPlatform.git
